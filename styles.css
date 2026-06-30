@@ -1,0 +1,42 @@
+#sci-translator-tooltip {
+  position: fixed;
+  z-index: 2147483647;
+  background: #1e1e2e;
+  color: #cdd6f4;
+  border: 1px solid #45475a;
+  border-radius: 8px;
+  padding: 10px 12px;
+  font-family: system-ui, sans-serif;
+  font-size: 14px;
+  max-width: 320px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+  line-height: 1.5;
+}
+
+.sci-buttons {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 8px;
+}
+
+.sci-buttons button {
+  flex: 1;
+  background: #313244;
+  color: #cdd6f4;
+  border: 1px solid #45475a;
+  border-radius: 6px;
+  padding: 4px 6px;
+  font-size: 12px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.sci-buttons button:hover {
+  background: #45475a;
+}
+
+.sci-result {
+  min-height: 1em;
+  font-size: 13px;
+  color: #a6e3a1;
+}

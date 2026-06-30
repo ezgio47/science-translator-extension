@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <style>
+    body { font-family: system-ui, sans-serif; width: 260px; padding: 16px; margin: 0; }
+    h2 { font-size: 15px; margin: 0 0 12px; }
+    label { display: block; font-size: 13px; margin-bottom: 4px; }
+    input { width: 100%; box-sizing: border-box; padding: 6px 8px; font-size: 13px;
+            border: 1px solid #ccc; border-radius: 4px; }
+    button { margin-top: 10px; width: 100%; padding: 7px; font-size: 13px;
+             background: #6c63ff; color: #fff; border: none; border-radius: 4px; cursor: pointer; }
+    button:hover { background: #574fd6; }
+    #status { margin-top: 8px; font-size: 12px; color: green; min-height: 1em; }
+  </style>
+</head>
+<body>
+  <h2>Science Translator</h2>
+  <label for="apiKey">Anthropic API-Key</label>
+  <input type="password" id="apiKey" placeholder="sk-ant-…">
+  <button id="save">Speichern</button>
+  <div id="status"></div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
